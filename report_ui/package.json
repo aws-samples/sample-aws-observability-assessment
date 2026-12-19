@@ -13,7 +13,7 @@
   "dependencies": {
     "@cloudscape-design/collection-hooks": "1.0.111",
     "@cloudscape-design/components": "3.0.1421",
-    "@cloudscape-design/global-styles": "1.0.72",
+    "@cloudscape-design/global-styles": "1.0.73",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
